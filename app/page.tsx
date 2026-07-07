@@ -110,11 +110,10 @@ export default function Home() {
                 <button
                   key={category.id}
                   onClick={() => setSelectedCategory(category.id)}
-                  className={`block w-full rounded-2xl border px-4 py-3 text-left text-sm font-medium transition ${
-                    selectedCategory === category.id
+                  className={`block w-full rounded-2xl border px-4 py-3 text-left text-sm font-medium transition ${selectedCategory === category.id
                       ? "border-orange-500 bg-orange-50 text-orange-900 dark:border-orange-400 dark:bg-orange-500/10"
                       : "border-slate-200 bg-white text-slate-700 hover:border-orange-300 hover:bg-orange-50 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-200 dark:hover:bg-slate-800"
-                  }`}
+                    }`}
                 >
                   <div className="flex items-center justify-between">
                     <span>{category.name}</span>
